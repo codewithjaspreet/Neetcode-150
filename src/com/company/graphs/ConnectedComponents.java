@@ -24,6 +24,7 @@ public class ConnectedComponents {
                 dfs(graph, e.nbr, visited, comp);
             }
         }
+
     }
     static class Edge {
         int src;
